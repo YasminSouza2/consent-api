@@ -1,0 +1,18 @@
+# Maven
+/target/
+
+# Build
+*.jar
+*.war
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse (você tem .settings)
+.settings/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
